@@ -1,0 +1,20 @@
+{
+    "shortcuts": [
+        {
+            "hotkey": "^!n",
+            "path": "C:\\Program Files\\Notepad++\\notepad++.exe",
+            "name": "Open Notepad++"
+        }
+    ],
+    
+"hotkey_showList": "^!l",
+"hotkey_reload": "^!r",
+"hotkey_editScript": "^!e",
+"hotkey_editJson": "^!j",
+"hotkey_exit": "^!x",
+"media_play_pause": "^!DOWN",
+"media_next": "^!RIGHT",
+"media_prev": "^!LEFT",
+
+"editor_path": "C:\\Program Files\\Notepad++\\notepad++.exe",
+}
